@@ -1,1 +1,1 @@
-Welcome to the fin-tas-tech wiki!
+Welcome to the fintastech wiki!
